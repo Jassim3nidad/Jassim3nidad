@@ -132,7 +132,7 @@ Latest meaningful transmissions across public systems — dependency-bot noise f
 
 <!-- ACTIVITY:START -->
 ```text
-2026-11-02  Veritxt ··············· Rename the app to VeriText on the merged risk…
+2026-11-10  Veritxt ··············· Show the model cutoff as 0.37 instead of 0.36…
 2026-08-29  FlintLock ············· Revision (g): the pre-push-config hypothesis …
 2026-08-18  CrateCompass ·········· Remove autoPort workaround now that its cause…
 2026-08-04  7th-south-street ······ Update product grid images with real photos
@@ -160,7 +160,7 @@ Available for thoughtful collaborations, internships, and systems worth building
 <div align="center">
 
 `SENTINEL FORGE · PROFILE.V1` <!-- SYNC:START -->
-`LAST TELEMETRY REFRESH: 2026-11-09 11:34 UTC`
+`LAST TELEMETRY REFRESH: 2026-11-16 11:22 UTC`
 <!-- SYNC:END -->
 
 *Transmission complete. Somewhere in the queue, the next system is already compiling.*
